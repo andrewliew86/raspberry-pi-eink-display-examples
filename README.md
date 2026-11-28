@@ -2,6 +2,12 @@
 
 Python demos for a Waveshare 3.52-inch black-and-white e-Paper HAT (360 × 240) on a Raspberry Pi. The project includes a still-image demo, molecular animations, and a Melbourne weather and clock display.
 
+## Display in action
+
+| Melbourne weather and clock | DNA structure rendered in PyMOL |
+| --- | --- |
+| <img src="images/weather-display.jpg" alt="E-ink display showing Melbourne weather, date, time, wind, humidity and moon phase" width="320"> | <img src="images/dna-display.jpg" alt="E-ink display showing a DNA structure rendered in PyMOL" width="320"> |
+
 ## Raspberry Pi setup
 
 1. With the Pi powered off, fit the HAT onto its 40-pin GPIO header. If you're using the cable, follow the wiring table in the [Waveshare manual](https://www.waveshare.com/wiki/3.52inch_e-Paper_HAT_Manual).
